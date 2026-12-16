@@ -1,0 +1,50 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.home-container {
+  min-height: 100vh;
+  background-color: #7e80ff;
+  color: #ffffff;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  font-family:serif;
+}
+
+.home-title {
+  margin-bottom: 24px;
+}
+
+.button-group {
+  display: flex;
+  gap: 12px;
+}
+
+.btn {
+  color: #ffffff;
+  border: none;
+  padding: 10px 24px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 16px;
+  font-weight: bold;
+}
+
+.btn-login {
+  background-color: #2563eb;
+}
+
+.btn-login:hover {
+  background-color: #1d4ed8;
+}
+
+.btn-register {
+  background-color: #16a34a;
+}
+
+.btn-register:hover {
+  background-color: #15803d;
+}
